@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SDIHS - Grade 10 Makiling</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background-color: #f4f4f4; }
+    .header { background-color: #0b6600; color: white; text-align: center; padding: 20px 10px; border-bottom: 1px solid #084d00; }
+    .header h2 { font-size: 16px; margin-bottom: 5px; }
+    .header p { font-size: 12px; margin: 2px 0; }
+    .header .motto { font-style: italic; }
+    .navbar { background-color: #0b6600; display: flex; flex-wrap: wrap; padding: 8px 15px; gap: 15px; }
+    .navbar a { color: white; text-decoration: none; font-size: 12px; font-weight: bold; }
+    .navbar a:hover { text-decoration: underline; color: #c8f7c5; }
+    .container { display: flex; min-height: 250px; background-color: white; }
+    .sidebar { width: 28%; background-color: #e6f4ea; padding: 15px 10px; display: flex; flex-direction: column; gap: 12px; border-right: 1px solid #ccc; }
+    .sidebar a { color: #0b6600; text-decoration: none; font-size: 12px; font-weight: bold; }
+    .sidebar a:hover { text-decoration: underline; }
+    .main-content { width: 72%; padding: 20px; }
+    .content-box { display: none; border: 1px solid #888; border-radius: 8px; padding: 20px; width: 100%; background-color: #fff; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+    .content-box:target { display: block; }
+    .main-content:not(:has(.content-box:target)) #home { display: block; }
+    .content-box h3 { margin-bottom: 10px; color: #111; }
+    .content-box p { font-size: 13px; line-height: 1.5; color: #333; }
+    .footer { background-color: #0b6600; color: white; display: flex; justify-content: space-around; padding: 12px 10px; font-size: 11px; font-weight: bold; text-align: center; }
+    .member { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+    .member img { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid white; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+  <img src="SDIHS.jpe" alt="SDIHS Logo" style="width: 80px; height: auto; border-radius: 50px;">
+  <h2>SDIHS</h2>
+  <p>Santa Domingo Integrated High School</p>
+  <p class="motto">Batang Santo Likas na Mabait, Matalino, at Aktibo!</p>
+</div>
+
+
+  <div class="navbar">
+    <a href="#home">Home</a>
+    <a href="#guide">Guide</a>
+    <a href="#contents">Contents</a>
+    <a href="#information">Information</a>
+    <a href="#activity">Activity</a>
+    <a href="#assessments">Assessments</a>
+    <a href="#enrichment">Enrichment Activities</a>
+    <a href="#aboutus">About Us</a>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <a href="#performance">Performance Standard</a>
+      <a href="#content_std">Content Standard</a>
+      <a href="#competency">Learning Competency</a>
+      <a href="#references">References</a>
+    </div>
+
+    <div class="main-content">
+      <div class="content-box" id="home">
+        <h1>Grade 8</h1>
+        <p><strong>Tle-Industrial Arts</strong></p>
+        <p><strong>Third Term</strong></p>
+      </div>
+
+      <div class="content-box" id="guide">
+        <h3>Guide Card</h3>
+        <p><strong>Welcome Grade 8 Learners!</strong></p><br>
+        <p>This SIM is designed for you who struggle and encounter difficulty in discussing and computing repair service cost in industrial arts. Doing different activities / cards will enhance your knowledge, skills and address the following questions:</p>
+        <ul style="margin-left: 20px; font-size: 13px; line-height: 1.5; color: #333; margin-top: 8px; margin-bottom: 12px;">
+          <li>What are the main components of repair service cost in industrial arts?</li>
+          <li>How do you determine replacement material costing and manpower labor costing?</li>
+          <li>Why is accurate repair service costing important in industrial arts services?</li>
+        </ul>
+        <p><strong>Contents</strong><br>
+        Service Cost in Industrial Arts<br>
+        ✓ Replacement material costing<br>
+        ✓ Manpower labor costing</p>
+      </div>
+
+      <div class="content-box" id="contents">
+        <h3>Contents</h3>
+        <p><strong>Third Term – Week 10: Industrial Arts</strong></p><br>
+        <ul style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333;">
+          <li><strong>Main Topic:</strong> Repair Service Cost in Industrial Arts</li>
+          <li><strong>Sub-topic 1:</strong> Replacement Material Costing</li>
+          <li><strong>Sub-topic 2:</strong> Manpower Labor Costing</li>
+        </ul>
+      </div>
+
+      <div class="content-box" id="information">
+        <h3>Information Card: Repair Service Costs</h3>
+        <p><strong>Repair Service Cost</strong> refers to the total amount charged to a customer for fixing, maintaining, or restoring damaged tools, appliances, or equipment in industrial arts.</p><br>
+        <p><strong>Two Main Components of Service Cost:</strong></p>
+        <ul style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333; margin-top: 5px; margin-bottom: 10px;">
+          <li><strong>Replacement Material Costing:</strong> The exact cost of new spare parts, wires, bolts, or consumables used to replace defective components (based on receipts or market price).</li>
+          <li><strong>Manpower Labor Costing:</strong> The fee charged for the technician's time, skill, and effort spent diagnosing and repairing the item (computed hourly or per job).</li>
+        </ul>
+        <p><strong>Formula:</strong><br>
+        Total Service Cost = Replacement Material Cost + Manpower Labor Cost</p>
+      </div>
+             <div class="content-box" id="activity">
+    <h3>Activity Card 1: Compute the Cost!</h3>
+    <p><strong>Directions:</strong> Read the scenario below and compute the total repair service cost.</p><br>
+    <p><strong>Scenario:</strong><br>
+    Mang Juan brought an electric fan for repair. The technician replaced a defective thermal fuse worth <strong>₱80.00</strong> and a capacitor worth <strong>₱120.00</strong>. The technician spent 2 hours fixing it at a labor rate of <strong>₱150.00 per hour</strong>.</p><br>
+    <p><strong>Guide Questions:</strong></p>
+    <ol style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333;">
+        <li>How much is the total Replacement Material Cost?</li>
+        <li>How much is the total Manpower Labor Cost?</li>
+        <li>What is the Total Repair Service Cost?</li>
+    </ol>
+
+    <hr style="margin: 25px 0; border: 0; border-top: 1px solid #ccc;">
+
+    <h3>Activity Card 2: Compute the Cost!</h3>
+    
+    <p><strong>Scenario:</strong><br>
+    Aling Rosa brought her electric fan for repair. The technician replaced a defective motor worth <strong>₱250.00</strong> and a switch worth <strong>₱90.00</strong>. The technician spent 3 hours fixing it at a labor rate of <strong>₱120.00 per hour</strong>.</p><br>
+    <p><strong>Guide Questions:</strong></p>
+    <ol style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333;">
+        <li>How much is the total Replacement Material Cost?</li>
+        <li>How much is the total Manpower Labor Cost?</li>
+        <li>What is the Total Repair Service Cost?</li>
+    </ol>
+
+    <hr style="margin: 25px 0; border: 0; border-top: 1px solid #ccc;">
+
+    <h3>Activity Card 3: Compute the Cost!</h3>
+   
+    <p><strong>Scenario:</strong><br>
+    Kuya Carlo brought a malfunctioning flat iron to the repair shop. The technician replaced a defective thermostat worth <strong>₱140.00</strong> and a pilot lamp worth <strong>₱45.00</strong>. The technician spent 1.5 hours fixing it at a labor rate of <strong>₱160.00 per hour</strong>.</p><br>
+    <p><strong>Guide Questions:</strong></p>
+    <ol style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333;">
+        <li>How much is the total Replacement Material Cost?</li>
+        <li>How much is the total Manpower Labor Cost?</li>
+        <li>What is the Total Repair Service Cost?</li>
+    </ol>
+</div>
+
+
+
+      <div class="content-box" id="assessments">
+        <h3>Assessment Card</h3>
+        <p><strong>Directions:</strong> Choose the letter of the correct answer.</p><br>
+        <ol style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333;">
+          <li>Which cost covers the price of spare parts used during a repair?<br>
+          a. Labor Cost &nbsp; b. Replacement Material Cost &nbsp; c. Delivery Cost</li>
+          <li>What do you call the payment for the technician's skill and time?<br>
+          a. Manpower Labor Cost &nbsp; b. Material Cost &nbsp; c. Overhead Cost</li>
+          <li>If materials cost ₱200 and labor is ₱300, what is the total service cost?<br>
+          a. ₱100 &nbsp; b. ₱300 &nbsp; c. ₱500</li>
+          <li>Why is it important to give an accurate cost estimate before repairing?<br>
+          a. To overcharge clients &nbsp; b. To build trust and fairness &nbsp; c. To waste materials</li>
+          <li>Which document is best used as proof for replacement material prices?<br>
+          a. Official Receipt &nbsp; b. Diary &nbsp; c. Sketchpad</li>
+        </ol>
+      </div>
+
+      <div class="content-box" id="enrichment">
+        <h3>Enrichment Activities</h3>
+        <p><strong>Mini-Survey Task:</strong></p><br>
+        <p>Interview a local technician or repair shop owner in your barangay (e.g., cellphone, appliance, or motorcycle repair). Ask them:</p>
+        <ul style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333; margin-top: 5px;">
+          <li>How do they compute their minimum labor fee?</li>
+          <li>How do they inform customers if a replacement part is expensive?</li>
+        </ul>
+      </div>
+
+      <div class="content-box" id="aboutus">
+        <h3>About Us</h3>
+        <p>We are Grade 10 – Makiling students of <strong>Santo Domingo Integrated High School (SDIHS)</strong>.</p><br>
+        <p><strong>This Strategic Intervention Material (SIM) website was created by</strong> <strong> <a href="https://www.facebook.com/princess.ayanna.manaog">Princess Ayanna Manaog</a></strong>, <strong>      <a href="https://www.facebook.com/ayesha.rodriguez.10420">Ayesha Lush Rodriguez</a></strong>,<strong> and </strong> <strong> <a href="https://www.facebook.com/milagrace.solis.2025">Mila Grace Solis</a </strong> to help Grade 8 learners easily understand Repair Service Costing in Industrial Arts.</p>
+      </div>
+
+      <div class="content-box" id="performance">
+        <h3>Performance Standard</h3>
+        <p>The learners perform simple diagnostics and simple troubleshooting in industrial arts services.</p>
+      </div>
+
+      <div class="content-box" id="content_std">
+        <h3>Content Standard</h3>
+        <p>The learners demonstrate an understanding of the concepts and principles in performing simple diagnostics and simple troubleshooting in industrial arts services.</p>
+      </div>
+
+      <div class="content-box" id="competency">
+        <h3>Learning Competency</h3>
+        <p>The learners perform simple diagnostics and simple troubleshooting in industrial arts services.</p>
+      </div>
+
+      <div class="content-box" id="references">
+        <h3>References</h3>
+        <ul style="margin-left: 20px; font-size: 13px; line-height: 1.6; color: #333;">
+          <li>DepEd MATATAG Curriculum Guide: EPP/TLE (Grades 4–10) – Industrial Arts, August 2023, page 92.</li>
+          <li>Grade 8 TLE Industrial Arts Learning Module (Third Term – Week 10).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="member">
+      <img src="ayanna.jpe" alt="P1">
+      <span>Princess Ayanna Manaog</span>
+    </div>
+    <div class="member">
+      <img src="aye.jpe" alt="P2">
+      <span>Ayesha Lush Rodriguez</span>
+    </div>
+    <div class="member">
+      <img src="solis.jpe" alt="P3">
+      <span>Mila Grace Solis</span>
+    </div>
+  </div>
+
+</body>
+</html>
